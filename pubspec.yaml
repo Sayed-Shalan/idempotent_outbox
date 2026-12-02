@@ -1,0 +1,17 @@
+name: idempotent_outbox
+description: Framework-agnostic offline outbox for Dart with idempotency keys, retries with backoff, dead-lettering and pluggable storage.
+version: 0.1.0
+repository: https://github.com/Sayed-Shalan/idempotent_outbox
+issue_tracker: https://github.com/Sayed-Shalan/idempotent_outbox/issues
+topics:
+  - outbox
+  - offline-first
+  - idempotency
+  - sync
+
+environment:
+  sdk: ^3.4.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

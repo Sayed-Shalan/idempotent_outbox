@@ -3,4 +3,5 @@ library;
 
 export 'src/entry.dart';
 export 'src/memory_store.dart';
+export 'src/outbox.dart';
 export 'src/store.dart';
